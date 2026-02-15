@@ -1,0 +1,249 @@
+2026-02-09 17:36:56,776 - src.agent.agent - INFO - [ANALYZE_QUERY] Analyzing query: 推荐几篇机器学习相关的论文
+2026-02-09 17:37:08,754 - src.agent.agent - INFO - [ANALYZE_QUERY] Query analysis text: 好的，让我来仔细分析一下这个用户的查询：“推荐几篇机器学习相关的论文”。
+
+首先，查询的内容是关于“机器学习”领域的“论文”推荐，因此可以确定这是一个学术研究类型的查询。用户的意图很明显，就是在寻找该领域内的学术资源，可能是为了了解最新研究、深入特定主题或者寻找参考资料。
+
+接下来提取关键词。显然，“机器学习”和“论文”是核心词汇。此外，“推荐”和“几篇”也提供了上下文信息，表明用户希望得到多个建议，而不仅仅是单一的论文。
+
+关于复杂度，由于用户没有具体说明需要哪方面的论文（如某个子领域或特定问题），可以归类为中等。如果用户要求更具体的主题，比如“深度学习在图像识别中的应用论文”，那复杂度可能会更高。
+
+是否需要外部数据支持？是的，因为推荐论文需要访问学术数据库或最新研究成果，这些信息不在内部知识库中，所以需要标记为true。
+
+所属领域明确是“计算机科学”，机器学习是该领域的一个重要分支。
+
+总结一下，这个查询是学术研究类型，用户希望获得机器学习领域的论文推荐，复杂度中等，且需要外部数据支持。
+```json
+{
+  "query_type": "学术研究",
+  "keywords": ["推荐", "机器学习", "论文"],
+  "intent": "用户希望获取机器学习领域内具有参考价值的学术论文推荐",
+  "complexity": "中等",
+  "needs_external_data": true,
+  "domain": "计算机科学"
+}
+```
+2026-02-09 17:37:08,760 - src.agent.agent - INFO - [ANALYZE_QUERY] Query analysis: {'query_type': '学术研究', 'keywords': ['推荐', '机器学习', '论文'], 'intent': '用户希望获取机器学习领域内具有参考价值的学术论文推荐', 'complexity': '中等', 'needs_external_data': True, 'domain': '计算机科学'}
+2026-02-09 17:37:08,760 - src.agent.agent - INFO - [DECIDE_ACTION] Deciding action based on query analysis
+2026-02-09 17:37:23,588 - src.agent.agent - INFO - [DECIDE_ACTION] LLM decision text: 好的，让我来分析一下用户的查询和可用的工具选项。用户的请求是“推荐几篇机器学习相关的论文”，查询分析显示这是一个学术研究类型的请求，用户希望获取机器学习领域内有参考价值的学术论文推荐。关键词包括“推荐”、“机器学习”和“论文”，领域是计算机科学，复杂度中等，并且需要外部数据。
+
+首先，我需要确定哪个工具最适合这种类型的请求。由于用户需要的是学术论文，arXiv搜索工具显然是最合适的，因为它专门用于搜索学术论文，特别是在计算机科学、数学和物理等领域。相比之下，RAG系统主要用于从本地知识库检索信息，如果本地库中没有相关的论文数据，可能无法满足需求。Wikipedia主要用于百科知识的查询，而Web搜索虽然广泛但不够针对性。
+
+接下来，我需要确定工具的参数。根据arXiv工具的说明，参数包括keyword和max_results。用户的关键词是“机器学习”，所以keyword应该是“machine learning”或者“机器学习”。由于用户希望推荐几篇论文，max_results可以设为5或10，这里我选择5，避免返回过多结果。
+
+因此，使用arXiv工具是最佳选择，因为它直接针对学术论文搜索，能够提供高质量的推荐。其他工具要么不够专业，要么可能无法提供所需的学术资源。
+
+最后，总结决策理由：用户的请求需要从学术数据库中获取机器学习领域的论文推荐，arXiv专门为此设计，能提供最新和相关的学术论文，因此是最合适的选择。
+```json
+{
+    "use_tool": true,
+    "tool_name": "arxiv",
+    "tool_params": {
+        "keyword": "machine learning",
+        "max_results": 5
+    },
+    "reason": "用户请求需要从学术数据库中获取机器学习领域的论文推荐，arXiv是一个专门收录学术预印本的平台，能够提供最新且相关的学术论文，适合满足这一需求。"
+}
+```
+2026-02-09 17:37:23,588 - src.agent.agent - INFO - [DECIDE_ACTION] LLM decision: {'use_tool': True, 'tool_name': 'arxiv', 'tool_params': {'keyword': 'machine learning', 'max_results': 5}, 'reason': '用户请求需要从学术数据库中获取机器学习领域的论文推荐，arXiv是一个专门收录学术预印本的平台，能够提供最新且相关的学术论文，适合满足这一需求。'}
+2026-02-09 17:37:23,588 - src.agent.agent - INFO - [DECIDE_ACTION] Decision: Use tool arxiv with params {'keyword': 'machine learning', 'max_results': 5}
+2026-02-09 17:37:23,588 - src.agent.agent - INFO - [GENERATE_RESPONSE] Generating final response
+2026-02-09 17:37:24,233 - src.agent.agent - INFO - [GENERATE_RESPONSE] Executing tool search: arxiv with params {'keyword': 'machine learning', 'max_results': 5}
+2026-02-09 17:37:25,486 - src.agent.agent - INFO - [GENERATE_RESPONSE] arXiv搜索成功，使用中文关键词: machine learning
+2026-02-09 17:37:25,486 - src.agent.agent - INFO - [GENERATE_RESPONSE] External tool: arxiv, Search Results: {'success': True, 'source': 'arXiv', 'keyword': 'machine learning', 'total_results': 5, 'papers': [{'title': 'Changing Data Sources in the Age of Machine Learning for Official Statistics', 'authors': ['Cedric De Boom', 'Michael Reusens'], 'summary': 'Data science has become increasingly essential for the production of official statistics, as it enables the automated collection, processing, and analysis of large amounts of data. With such data science practices in place, it enables more timely, more insightful and more flexible reporting. However, the quality and integrity of data-science-driven statistics rely on the accuracy and reliability of the data sources and the machine learning techniques that support them. In particular, changes in data sources are inevitable to occur and pose significant risks that are crucial to address in the context of machine learning for official statistics.\n  This paper gives an overview of the main risks, liabilities, and uncertainties associated with changing data sources in the context of machine learning for official statistics. We provide a checklist of the most prevalent origins and causes of changing data sources; not only on a technical level but also regarding ownership, ethics, regulation, and public perception. Next, we highlight the repercussions of changing data sources on statistical reporting. These include technical effects such as concept drift, bias, availability, validity, accuracy and completeness, but also the neutrality and potential discontinuation of the statistical offering. We offer a few important precautionary measures, such as enhancing robustness in both data sourcing and statistical techniques, and thorough monitoring. In doing so, machine learning-based official statistics can maintain integrity, reliability, consistency, and relevance in policy-making, decision-making, and public discourse.', 'published': '2023-06-07', 'link': 'https://arxiv.org/pdf/2306.04338v1', 'arxiv_id': '2306.04338v1', 'category': 'stat.ML'}, {'title': 'DOME: Recommendations for supervised machine learning validation in biology', 'authors': ['Ian Walsh', 'Dmytro Fishman', 'Dario Garcia-Gasulla', 'Tiina Titma', 'Gianluca Pollastri', 'The ELIXIR Machine Learning focus group', 'Jen Harrow', 'Fotis E. Psomopoulos', 'Silvio C. E. Tosatto'], 'summary': 'Modern biology frequently relies on machine learning to provide predictions and improve decision processes. There have been recent calls for more scrutiny on machine learning performance and possible limitations. Here we present a set of community-wide recommendations aiming to help establish standards of supervised machine learning validation in biology. Adopting a structured methods description for machine learning based on data, optimization, model, evaluation (DOME) will aim to help both reviewers and readers to better understand and assess the performance and limitations of a method or outcome. The recommendations are formulated as questions to anyone wishing to pursue implementation of a machine learning algorithm. Answers to these questions can be easily included in the supplementary material of published papers.', 'published': '2020-06-25', 'link': 'https://arxiv.org/pdf/2006.16189v4', 'arxiv_id': '2006.16189v4', 'category': 'q-bio.OT'}, {'title': 'Learning Curves for Decision Making in Supervised Machine Learning: A Survey', 'authors': ['Felix Mohr', 'Jan N. van Rijn'], 'summary': 'Learning curves are a concept from social sciences that has been adopted in the context of machine learning to assess the performance of a learning algorithm with respect to a certain resource, e.g., the number of training examples or the number of training iterations. Learning curves have important applications in several machine learning contexts, most notably in data acquisition, early stopping of model training, and model selection. For instance, learning curves can be used to model the performance of the combination of an algorithm and its hyperparameter configuration, providing insights into their potential suitability at an early stage and often expediting the algorithm selection process. Various learning curve models have been proposed to use learning curves for decision making. Some of these models answer the binary decision question of whether a given algorithm at a certain budget will outperform a certain reference performance, whereas more complex models predict the entire learning curve of an algorithm. We contribute a framework that categorises learning curve approaches using three criteria: the decision-making situation they address, the intrinsic learning curve question they answer and the type of resources they use. We survey papers from the literature and classify them into this framework.', 'published': '2022-01-28', 'link': 'https://arxiv.org/pdf/2201.12150v2', 'arxiv_id': '2201.12150v2', 'category': 'cs.LG'}, {'title': 'Active learning for data streams: a survey', 'authors': ['Davide Cacciarelli', 'Murat Kulahci'], 'summary': 'Online active learning is a paradigm in machine learning that aims to select the most informative data points to label from a data stream. The problem of minimizing the cost associated with collecting labeled observations has gained a lot of attention in recent years, particularly in real-world applications where data is only available in an unlabeled form. Annotating each observation can be time-consuming and costly, making it difficult to obtain large amounts of labeled data. To overcome this issue, many active learning strategies have been proposed in the last decades, aiming to select the most informative observations for labeling in order to improve the performance of machine learning models. These approaches can be broadly divided into two categories: static pool-based and stream-based active learning. Pool-based active learning involves selecting a subset of observations from a closed pool of unlabeled data, and it has been the focus of many surveys and literature reviews. However, the growing availability of data streams has led to an increase in the number of approaches that focus on online active learning, which involves continuously selecting and labeling observations as they arrive in a stream. This work aims to provide an overview of the most recently proposed approaches for selecting the most informative observations from data streams in real time. We review the various techniques that have been proposed and discuss their strengths and limitations, as well as the challenges and opportunities that exist in this area of research.', 'published': '2023-02-17', 'link': 'https://arxiv.org/pdf/2302.08893v4', 'arxiv_id': '2302.08893v4', 'category': 'stat.ML'}, {'title': 'Physics-Inspired Interpretability Of Machine Learning Models', 'authors': ['Maximilian P Niroomand', 'David J Wales'], 'summary': 'The ability to explain decisions made by machine learning models remains one of the most significant hurdles towards widespread adoption of AI in highly sensitive areas such as medicine, cybersecurity or autonomous driving. Great interest exists in understanding which features of the input data prompt model decision making. In this contribution, we propose a novel approach to identify relevant features of the input data, inspired by methods from the energy landscapes field, developed in the physical sciences. By identifying conserved weights within groups of minima of the loss landscapes, we can identify the drivers of model decision making. Analogues to this idea exist in the molecular sciences, where coordinate invariants or order parameters are employed to identify critical features of a molecule. However, no such approach exists for machine learning loss landscapes. We will demonstrate the applicability of energy landscape methods to machine learning models and give examples, both synthetic and from the real world, for how these methods can help to make models more interpretable.', 'published': '2023-04-05', 'link': 'https://arxiv.org/pdf/2304.02381v2', 'arxiv_id': '2304.02381v2', 'category': 'cs.LG'}], 'timestamp': '2026-02-09T17:37:25.485540'}
+2026-02-09 17:37:25,486 - src.agent.agent - INFO - [GENERATE_RESPONSE] External search completed using tool: arxiv
+2026-02-09 17:37:25,487 - src.agent.agent - INFO - [DONE] Agent execution completed
+2026-02-09 17:39:59,748 - src.agent.agent - INFO - [ANALYZE_QUERY] Analyzing query: 推荐几篇机器学习相关的论文
+2026-02-09 17:40:20,854 - src.agent.agent - INFO - [ANALYZE_QUERY] Query analysis text: 好的，我现在需要分析用户查询“推荐几篇机器学习相关的论文”。首先，我要确定查询类型。用户想找的是论文，这显然属于学术研究的范畴。接下来是关键词提取，很明显“机器学习”和“论文”是核心关键词，可能还包括“推荐”。
+
+然后，分析用户意图。用户可能正在寻找机器学习领域的最新或经典论文，可能是为了研究、学习或参考用途。这需要具体了解当前的研究趋势或重要文献。
+
+关于复杂度，虽然机器学习本身是一个复杂的领域，但仅推荐论文这个任务相对简单，所以我会归类为“中等”，因为可能需要考虑论文的质量和相关性。
+
+是否需要外部数据？是的，因为要提供论文推荐，可能需要数据库或学术资源支持，比如Google Scholar或arXiv的数据。
+
+最后，所属领域很明确是计算机科学，尤其是机器学习这一分支。
+
+总结下来，json结构应该像这样：学术研究类型，包含机器学习和论文的关键词，意图是获取推荐，中等复杂度，需要外部数据，属于计算机科学领域。
+```json
+{
+  "query_type": "学术研究",
+  "keywords": ["推荐", "机器学习", "论文"],
+  "intent": "用户希望获取机器学习领域相关的学术论文推荐，可能是为了研究、学习或参考。",
+  "complexity": "中等",
+  "needs_external_data": true,
+  "domain": "计算机科学"
+}
+```
+2026-02-09 17:40:20,855 - src.agent.agent - INFO - [ANALYZE_QUERY] Query analysis: {'query_type': '学术研究', 'keywords': ['推荐', '机器学习', '论文'], 'intent': '用户希望获取机器学习领域相关的学术论文推荐，可能是为了研究、学习或参考。', 'complexity': '中等', 'needs_external_data': True, 'domain': '计算机科学'}
+2026-02-09 17:40:20,855 - src.agent.agent - INFO - [DECIDE_ACTION] Deciding action based on query analysis
+2026-02-09 17:40:34,206 - src.agent.agent - INFO - [DECIDE_ACTION] LLM decision text: 好的，我现在需要分析用户的查询，并决定是否需要使用外部工具以及选择哪个工具。用户的问题是“推荐几篇机器学习相关的论文”。首先看查询分析部分：
+
+类型是学术研究，意图是获取机器学习领域的论文推荐，关键词包括“推荐”、“机器学习”和“论文”，领域是计算机科学，复杂度中等，明确指出需要外部数据。
+
+接下来看可用工具列表：
+1. RAG系统：适合从本地知识库检索信息，适用于学术研究和技术问题，但用户需要的是具体的论文推荐，可能要求最新或权威的论文，而RAG的本地知识库可能不够全面或更新不及时。
+2. arXiv搜索工具：专门用于搜索学术论文，尤其在计算机科学、数学等领域，这正是用户需要的。可以输入关键词“机器学习”，并设定max_results来限制数量，符合用户需求。
+3. Wikipedia：适合概念解释和一般知识，不太适合具体论文推荐。
+4. Web搜索：通用搜索，但不如arXiv专业和精准。
+
+所以，选择arXiv搜索工具最合适，因为它直接针对学术论文，能够提供最新的、相关的研究论文。设置keyword为“machine learning”，max_results为5或10，这样用户能得到适量的推荐。RAG虽然也相关，但可能不如arXiv专业和广泛。因此，最终决定使用arXiv工具。
+```json
+{
+    "use_tool": true,
+    "tool_name": "arxiv",
+    "tool_params": {
+        "keyword": "machine learning",
+        "max_results": 5
+    },
+    "reason": "用户需要获取机器学习领域的学术论文推荐，arXiv是专门搜索学术论文的工具，能直接返回相关领域的最新研究成果。使用关键词'machine learning'并限制结果数量可以精准满足需求。"
+}
+```
+2026-02-09 17:40:34,207 - src.agent.agent - INFO - [DECIDE_ACTION] LLM decision: {'use_tool': True, 'tool_name': 'arxiv', 'tool_params': {'keyword': 'machine learning', 'max_results': 5}, 'reason': "用户需要获取机器学习领域的学术论文推荐，arXiv是专门搜索学术论文的工具，能直接返回相关领域的最新研究成果。使用关键词'machine learning'并限制结果数量可以精准满足需求。"}
+2026-02-09 17:40:34,207 - src.agent.agent - INFO - [DECIDE_ACTION] Decision: Use tool arxiv with params {'keyword': 'machine learning', 'max_results': 5}
+2026-02-09 17:40:34,207 - src.agent.agent - INFO - [GENERATE_RESPONSE] Generating final response
+2026-02-09 17:40:34,777 - src.agent.agent - INFO - [GENERATE_RESPONSE] Executing tool search: arxiv with params {'keyword': 'machine learning', 'max_results': 5}
+2026-02-09 17:40:35,924 - src.agent.agent - INFO - [GENERATE_RESPONSE] arXiv搜索成功，使用中文关键词: machine learning
+2026-02-09 17:40:35,924 - src.agent.agent - INFO - [GENERATE_RESPONSE] External tool: arxiv, Search Results: {'success': True, 'source': 'arXiv', 'keyword': 'machine learning', 'total_results': 5, 'papers': [{'title': 'Changing Data Sources in the Age of Machine Learning for Official Statistics', 'authors': ['Cedric De Boom', 'Michael Reusens'], 'summary': 'Data science has become increasingly essential for the production of official statistics, as it enables the automated collection, processing, and analysis of large amounts of data. With such data science practices in place, it enables more timely, more insightful and more flexible reporting. However, the quality and integrity of data-science-driven statistics rely on the accuracy and reliability of the data sources and the machine learning techniques that support them. In particular, changes in data sources are inevitable to occur and pose significant risks that are crucial to address in the context of machine learning for official statistics.\n  This paper gives an overview of the main risks, liabilities, and uncertainties associated with changing data sources in the context of machine learning for official statistics. We provide a checklist of the most prevalent origins and causes of changing data sources; not only on a technical level but also regarding ownership, ethics, regulation, and public perception. Next, we highlight the repercussions of changing data sources on statistical reporting. These include technical effects such as concept drift, bias, availability, validity, accuracy and completeness, but also the neutrality and potential discontinuation of the statistical offering. We offer a few important precautionary measures, such as enhancing robustness in both data sourcing and statistical techniques, and thorough monitoring. In doing so, machine learning-based official statistics can maintain integrity, reliability, consistency, and relevance in policy-making, decision-making, and public discourse.', 'published': '2023-06-07', 'link': 'https://arxiv.org/pdf/2306.04338v1', 'arxiv_id': '2306.04338v1', 'category': 'stat.ML'}, {'title': 'DOME: Recommendations for supervised machine learning validation in biology', 'authors': ['Ian Walsh', 'Dmytro Fishman', 'Dario Garcia-Gasulla', 'Tiina Titma', 'Gianluca Pollastri', 'The ELIXIR Machine Learning focus group', 'Jen Harrow', 'Fotis E. Psomopoulos', 'Silvio C. E. Tosatto'], 'summary': 'Modern biology frequently relies on machine learning to provide predictions and improve decision processes. There have been recent calls for more scrutiny on machine learning performance and possible limitations. Here we present a set of community-wide recommendations aiming to help establish standards of supervised machine learning validation in biology. Adopting a structured methods description for machine learning based on data, optimization, model, evaluation (DOME) will aim to help both reviewers and readers to better understand and assess the performance and limitations of a method or outcome. The recommendations are formulated as questions to anyone wishing to pursue implementation of a machine learning algorithm. Answers to these questions can be easily included in the supplementary material of published papers.', 'published': '2020-06-25', 'link': 'https://arxiv.org/pdf/2006.16189v4', 'arxiv_id': '2006.16189v4', 'category': 'q-bio.OT'}, {'title': 'Learning Curves for Decision Making in Supervised Machine Learning: A Survey', 'authors': ['Felix Mohr', 'Jan N. van Rijn'], 'summary': 'Learning curves are a concept from social sciences that has been adopted in the context of machine learning to assess the performance of a learning algorithm with respect to a certain resource, e.g., the number of training examples or the number of training iterations. Learning curves have important applications in several machine learning contexts, most notably in data acquisition, early stopping of model training, and model selection. For instance, learning curves can be used to model the performance of the combination of an algorithm and its hyperparameter configuration, providing insights into their potential suitability at an early stage and often expediting the algorithm selection process. Various learning curve models have been proposed to use learning curves for decision making. Some of these models answer the binary decision question of whether a given algorithm at a certain budget will outperform a certain reference performance, whereas more complex models predict the entire learning curve of an algorithm. We contribute a framework that categorises learning curve approaches using three criteria: the decision-making situation they address, the intrinsic learning curve question they answer and the type of resources they use. We survey papers from the literature and classify them into this framework.', 'published': '2022-01-28', 'link': 'https://arxiv.org/pdf/2201.12150v2', 'arxiv_id': '2201.12150v2', 'category': 'cs.LG'}, {'title': 'Active learning for data streams: a survey', 'authors': ['Davide Cacciarelli', 'Murat Kulahci'], 'summary': 'Online active learning is a paradigm in machine learning that aims to select the most informative data points to label from a data stream. The problem of minimizing the cost associated with collecting labeled observations has gained a lot of attention in recent years, particularly in real-world applications where data is only available in an unlabeled form. Annotating each observation can be time-consuming and costly, making it difficult to obtain large amounts of labeled data. To overcome this issue, many active learning strategies have been proposed in the last decades, aiming to select the most informative observations for labeling in order to improve the performance of machine learning models. These approaches can be broadly divided into two categories: static pool-based and stream-based active learning. Pool-based active learning involves selecting a subset of observations from a closed pool of unlabeled data, and it has been the focus of many surveys and literature reviews. However, the growing availability of data streams has led to an increase in the number of approaches that focus on online active learning, which involves continuously selecting and labeling observations as they arrive in a stream. This work aims to provide an overview of the most recently proposed approaches for selecting the most informative observations from data streams in real time. We review the various techniques that have been proposed and discuss their strengths and limitations, as well as the challenges and opportunities that exist in this area of research.', 'published': '2023-02-17', 'link': 'https://arxiv.org/pdf/2302.08893v4', 'arxiv_id': '2302.08893v4', 'category': 'stat.ML'}, {'title': 'Physics-Inspired Interpretability Of Machine Learning Models', 'authors': ['Maximilian P Niroomand', 'David J Wales'], 'summary': 'The ability to explain decisions made by machine learning models remains one of the most significant hurdles towards widespread adoption of AI in highly sensitive areas such as medicine, cybersecurity or autonomous driving. Great interest exists in understanding which features of the input data prompt model decision making. In this contribution, we propose a novel approach to identify relevant features of the input data, inspired by methods from the energy landscapes field, developed in the physical sciences. By identifying conserved weights within groups of minima of the loss landscapes, we can identify the drivers of model decision making. Analogues to this idea exist in the molecular sciences, where coordinate invariants or order parameters are employed to identify critical features of a molecule. However, no such approach exists for machine learning loss landscapes. We will demonstrate the applicability of energy landscape methods to machine learning models and give examples, both synthetic and from the real world, for how these methods can help to make models more interpretable.', 'published': '2023-04-05', 'link': 'https://arxiv.org/pdf/2304.02381v2', 'arxiv_id': '2304.02381v2', 'category': 'cs.LG'}], 'timestamp': '2026-02-09T17:40:35.923142'}
+2026-02-09 17:40:35,925 - src.agent.agent - INFO - [GENERATE_RESPONSE] External search completed using tool: arxiv
+2026-02-09 17:40:35,925 - src.agent.agent - INFO - [DONE] Agent execution completed
+2026-02-09 17:50:35,172 - src.agent.agent - INFO - [ANALYZE_QUERY] Analyzing query: 推荐几篇机器学习相关的论文
+2026-02-09 17:51:16,522 - src.agent.agent - INFO - [ANALYZE_QUERY] Query analysis text: 好的，我现在要分析用户的查询“推荐几篇机器学习相关的论文”。首先，我需要明确用户的意图。用户直接提到了“推荐”和“论文”，显然是在寻找学术资源，这与学术研究相关。因此，query_type应该是学术研究。
+
+接下来是关键词提取。用户的主要关键词有“推荐”、“机器学习”和“论文”。这些词汇能准确反映用户的查询需求。关键词列表应包括这三个词。
+
+关于意图描述，用户希望获取一些机器学习领域的论文推荐，可能用于研究、学习或了解最新进展。intent字段应详细说明这一点。
+
+复杂度方面，用户的要求比较明确，没有涉及复杂的理论或具体子领域，所以复杂度可以评估为中等。如果需要更具体的推荐，比如某个子领域的论文，复杂度可能会更高，但当前查询相对通用。
+
+是否需要外部数据支持？因为要推荐论文，显然需要访问学术数据库或论文库，所以needs_external_data应为true。
+
+所属领域很明显是计算机科学，特别是机器学习这个分支。
+
+最后，整理这些分析结果，确保JSON格式正确，并且没有遗漏任何字段。这样就能准确回应用户的需求了。
+```json
+{
+  "query_type": "学术研究",
+  "keywords": ["推荐", "机器学习", "论文"],
+  "intent": "用户希望获取关于机器学习领域的学术论文推荐，可能用于研究或学习参考。",
+  "complexity": "中等",
+  "needs_external_data": true,
+  "domain": "计算机科学"
+}
+```
+2026-02-09 17:51:16,522 - src.agent.agent - INFO - [ANALYZE_QUERY] Query analysis: {'query_type': '学术研究', 'keywords': ['推荐', '机器学习', '论文'], 'intent': '用户希望获取关于机器学习领域的学术论文推荐，可能用于研究或学习参考。', 'complexity': '中等', 'needs_external_data': True, 'domain': '计算机科学'}
+2026-02-09 17:51:16,522 - src.agent.agent - INFO - [DECIDE_ACTION] Deciding action based on query analysis
+2026-02-09 17:51:34,334 - src.agent.agent - INFO - [DECIDE_ACTION] LLM decision text: 好的，我需要分析用户查询“推荐几篇机器学习相关的论文”来决定是否使用外部工具以及选择哪个工具。首先，查询分析显示类型是学术研究，意图是获取机器学习领域的论文推荐，用于研究或学习。关键词包括推荐、机器学习和论文，领域是计算机科学，复杂度中等，并且需要外部数据。
+
+考虑到用户需要的是学术论文的推荐，arXiv搜索工具是最合适的选择，因为它专门用于搜索学术论文，特别是计算机科学、数学和物理等领域。RAG系统虽然也适用于学术研究，但它更适合从本地知识库检索信息，而用户可能需要更广泛、最新的论文资源。Wikipedia和Web搜索工具不太适合，因为Wikipedia适合概念解释，而Web搜索太泛泛。
+
+因此，决定使用arXiv搜索工具，关键词设为“machine learning”，并限制最大结果为5篇，既满足需求又不过于冗长。这样能为用户提供相关且高质量的论文推荐。
+```json
+{
+    "use_tool": true,
+    "tool_name": "arxiv",
+    "tool_params": {
+        "keyword": "machine learning",
+        "max_results": 5
+    },
+    "reason": "用户需要获取机器学习领域的学术论文推荐，arXiv搜索工具专门用于检索学术论文，适合计算机科学领域的查询，能够直接返回高质量的论文列表。相比RAG系统，arXiv能提供更广泛的学术资源；而Wikipedia和Web搜索工具不适合学术论文推荐场景。"
+}
+```
+2026-02-09 17:51:34,334 - src.agent.agent - INFO - [DECIDE_ACTION] LLM decision: {'use_tool': True, 'tool_name': 'arxiv', 'tool_params': {'keyword': 'machine learning', 'max_results': 5}, 'reason': '用户需要获取机器学习领域的学术论文推荐，arXiv搜索工具专门用于检索学术论文，适合计算机科学领域的查询，能够直接返回高质量的论文列表。相比RAG系统，arXiv能提供更广泛的学术资源；而Wikipedia和Web搜索工具不适合学术论文推荐场景。'}
+2026-02-09 17:51:34,334 - src.agent.agent - INFO - [DECIDE_ACTION] Decision: Use tool arxiv with params {'keyword': 'machine learning', 'max_results': 5}
+2026-02-09 17:51:34,334 - src.agent.agent - INFO - [GENERATE_RESPONSE] Generating final response
+2026-02-09 17:51:34,517 - src.agent.agent - INFO - [GENERATE_RESPONSE] Executing tool search: arxiv with params {'keyword': 'machine learning', 'max_results': 5}
+2026-02-09 17:51:35,816 - src.agent.agent - INFO - [GENERATE_RESPONSE] arXiv搜索成功，使用中文关键词: machine learning
+2026-02-09 17:51:35,816 - src.agent.agent - INFO - [GENERATE_RESPONSE] External tool: arxiv, Search Results: {'success': True, 'source': 'arXiv', 'keyword': 'machine learning', 'total_results': 5, 'papers': [{'title': 'Changing Data Sources in the Age of Machine Learning for Official Statistics', 'authors': ['Cedric De Boom', 'Michael Reusens'], 'summary': 'Data science has become increasingly essential for the production of official statistics, as it enables the automated collection, processing, and analysis of large amounts of data. With such data science practices in place, it enables more timely, more insightful and more flexible reporting. However, the quality and integrity of data-science-driven statistics rely on the accuracy and reliability of the data sources and the machine learning techniques that support them. In particular, changes in data sources are inevitable to occur and pose significant risks that are crucial to address in the context of machine learning for official statistics.\n  This paper gives an overview of the main risks, liabilities, and uncertainties associated with changing data sources in the context of machine learning for official statistics. We provide a checklist of the most prevalent origins and causes of changing data sources; not only on a technical level but also regarding ownership, ethics, regulation, and public perception. Next, we highlight the repercussions of changing data sources on statistical reporting. These include technical effects such as concept drift, bias, availability, validity, accuracy and completeness, but also the neutrality and potential discontinuation of the statistical offering. We offer a few important precautionary measures, such as enhancing robustness in both data sourcing and statistical techniques, and thorough monitoring. In doing so, machine learning-based official statistics can maintain integrity, reliability, consistency, and relevance in policy-making, decision-making, and public discourse.', 'published': '2023-06-07', 'link': 'https://arxiv.org/pdf/2306.04338v1', 'arxiv_id': '2306.04338v1', 'category': 'stat.ML'}, {'title': 'DOME: Recommendations for supervised machine learning validation in biology', 'authors': ['Ian Walsh', 'Dmytro Fishman', 'Dario Garcia-Gasulla', 'Tiina Titma', 'Gianluca Pollastri', 'The ELIXIR Machine Learning focus group', 'Jen Harrow', 'Fotis E. Psomopoulos', 'Silvio C. E. Tosatto'], 'summary': 'Modern biology frequently relies on machine learning to provide predictions and improve decision processes. There have been recent calls for more scrutiny on machine learning performance and possible limitations. Here we present a set of community-wide recommendations aiming to help establish standards of supervised machine learning validation in biology. Adopting a structured methods description for machine learning based on data, optimization, model, evaluation (DOME) will aim to help both reviewers and readers to better understand and assess the performance and limitations of a method or outcome. The recommendations are formulated as questions to anyone wishing to pursue implementation of a machine learning algorithm. Answers to these questions can be easily included in the supplementary material of published papers.', 'published': '2020-06-25', 'link': 'https://arxiv.org/pdf/2006.16189v4', 'arxiv_id': '2006.16189v4', 'category': 'q-bio.OT'}, {'title': 'Learning Curves for Decision Making in Supervised Machine Learning: A Survey', 'authors': ['Felix Mohr', 'Jan N. van Rijn'], 'summary': 'Learning curves are a concept from social sciences that has been adopted in the context of machine learning to assess the performance of a learning algorithm with respect to a certain resource, e.g., the number of training examples or the number of training iterations. Learning curves have important applications in several machine learning contexts, most notably in data acquisition, early stopping of model training, and model selection. For instance, learning curves can be used to model the performance of the combination of an algorithm and its hyperparameter configuration, providing insights into their potential suitability at an early stage and often expediting the algorithm selection process. Various learning curve models have been proposed to use learning curves for decision making. Some of these models answer the binary decision question of whether a given algorithm at a certain budget will outperform a certain reference performance, whereas more complex models predict the entire learning curve of an algorithm. We contribute a framework that categorises learning curve approaches using three criteria: the decision-making situation they address, the intrinsic learning curve question they answer and the type of resources they use. We survey papers from the literature and classify them into this framework.', 'published': '2022-01-28', 'link': 'https://arxiv.org/pdf/2201.12150v2', 'arxiv_id': '2201.12150v2', 'category': 'cs.LG'}, {'title': 'Active learning for data streams: a survey', 'authors': ['Davide Cacciarelli', 'Murat Kulahci'], 'summary': 'Online active learning is a paradigm in machine learning that aims to select the most informative data points to label from a data stream. The problem of minimizing the cost associated with collecting labeled observations has gained a lot of attention in recent years, particularly in real-world applications where data is only available in an unlabeled form. Annotating each observation can be time-consuming and costly, making it difficult to obtain large amounts of labeled data. To overcome this issue, many active learning strategies have been proposed in the last decades, aiming to select the most informative observations for labeling in order to improve the performance of machine learning models. These approaches can be broadly divided into two categories: static pool-based and stream-based active learning. Pool-based active learning involves selecting a subset of observations from a closed pool of unlabeled data, and it has been the focus of many surveys and literature reviews. However, the growing availability of data streams has led to an increase in the number of approaches that focus on online active learning, which involves continuously selecting and labeling observations as they arrive in a stream. This work aims to provide an overview of the most recently proposed approaches for selecting the most informative observations from data streams in real time. We review the various techniques that have been proposed and discuss their strengths and limitations, as well as the challenges and opportunities that exist in this area of research.', 'published': '2023-02-17', 'link': 'https://arxiv.org/pdf/2302.08893v4', 'arxiv_id': '2302.08893v4', 'category': 'stat.ML'}, {'title': 'Physics-Inspired Interpretability Of Machine Learning Models', 'authors': ['Maximilian P Niroomand', 'David J Wales'], 'summary': 'The ability to explain decisions made by machine learning models remains one of the most significant hurdles towards widespread adoption of AI in highly sensitive areas such as medicine, cybersecurity or autonomous driving. Great interest exists in understanding which features of the input data prompt model decision making. In this contribution, we propose a novel approach to identify relevant features of the input data, inspired by methods from the energy landscapes field, developed in the physical sciences. By identifying conserved weights within groups of minima of the loss landscapes, we can identify the drivers of model decision making. Analogues to this idea exist in the molecular sciences, where coordinate invariants or order parameters are employed to identify critical features of a molecule. However, no such approach exists for machine learning loss landscapes. We will demonstrate the applicability of energy landscape methods to machine learning models and give examples, both synthetic and from the real world, for how these methods can help to make models more interpretable.', 'published': '2023-04-05', 'link': 'https://arxiv.org/pdf/2304.02381v2', 'arxiv_id': '2304.02381v2', 'category': 'cs.LG'}], 'timestamp': '2026-02-09T17:51:35.816973'}
+2026-02-09 17:51:35,816 - src.agent.agent - INFO - [GENERATE_RESPONSE] External search completed using tool: arxiv
+2026-02-09 17:51:35,816 - src.agent.agent - INFO - [DONE] Agent execution completed
+2026-02-09 18:19:02,715 - src.agent.agent - INFO - [ANALYZE_QUERY] Analyzing query: 推荐几篇机器学习相关的论文
+2026-02-09 18:19:02,716 - src.agent.agent - INFO - [ANALYZE_QUERY] Error: get_prompt() takes 1 positional argument but 2 were given, retry=1
+2026-02-09 18:19:02,716 - src.agent.agent - INFO - [ANALYZE_QUERY] Analyzing query: 推荐几篇机器学习相关的论文
+2026-02-09 18:19:02,716 - src.agent.agent - INFO - [ANALYZE_QUERY] Error: get_prompt() takes 1 positional argument but 2 were given, retry=2
+2026-02-09 18:19:02,716 - src.agent.agent - INFO - [ANALYZE_QUERY] Analyzing query: 推荐几篇机器学习相关的论文
+2026-02-09 18:19:02,716 - src.agent.agent - INFO - [ANALYZE_QUERY] Error: get_prompt() takes 1 positional argument but 2 were given, retry=3
+2026-02-09 18:19:02,717 - src.agent.agent - INFO - [FAILED] Max retries reached, giving up
+2026-02-09 18:19:02,717 - src.agent.agent - INFO - [FAILED] Agent execution completed
+2026-02-09 18:21:07,360 - src.agent.agent - INFO - [ANALYZE_QUERY] Analyzing query: 推荐几篇机器学习相关的论文
+2026-02-09 18:21:07,360 - src.agent.agent - INFO - [ANALYZE_QUERY] Error: get_prompt() takes 1 positional argument but 2 were given, retry=1
+2026-02-09 18:21:07,360 - src.agent.agent - INFO - [ANALYZE_QUERY] Analyzing query: 推荐几篇机器学习相关的论文
+2026-02-09 18:21:07,360 - src.agent.agent - INFO - [ANALYZE_QUERY] Error: get_prompt() takes 1 positional argument but 2 were given, retry=2
+2026-02-09 18:21:07,360 - src.agent.agent - INFO - [ANALYZE_QUERY] Analyzing query: 推荐几篇机器学习相关的论文
+2026-02-09 18:21:07,360 - src.agent.agent - INFO - [ANALYZE_QUERY] Error: get_prompt() takes 1 positional argument but 2 were given, retry=3
+2026-02-09 18:21:07,360 - src.agent.agent - INFO - [FAILED] Max retries reached, giving up
+2026-02-09 18:21:07,360 - src.agent.agent - INFO - [FAILED] Agent execution completed
+2026-02-09 18:22:01,247 - src.agent.agent - INFO - [ANALYZE_QUERY] Analyzing query: 推荐几篇机器学习相关的论文
+2026-02-09 18:22:01,247 - src.agent.agent - INFO - [ANALYZE_QUERY] Error: get_prompt() takes 1 positional argument but 2 were given, retry=1
+2026-02-09 18:22:01,247 - src.agent.agent - INFO - [ANALYZE_QUERY] Analyzing query: 推荐几篇机器学习相关的论文
+2026-02-09 18:22:01,247 - src.agent.agent - INFO - [ANALYZE_QUERY] Error: get_prompt() takes 1 positional argument but 2 were given, retry=2
+2026-02-09 18:22:01,247 - src.agent.agent - INFO - [ANALYZE_QUERY] Analyzing query: 推荐几篇机器学习相关的论文
+2026-02-09 18:22:01,248 - src.agent.agent - INFO - [ANALYZE_QUERY] Error: get_prompt() takes 1 positional argument but 2 were given, retry=3
+2026-02-09 18:22:01,248 - src.agent.agent - INFO - [FAILED] Max retries reached, giving up
+2026-02-09 18:22:01,248 - src.agent.agent - INFO - [FAILED] Agent execution completed
+2026-02-09 18:22:03,305 - src.agent.agent - INFO - [ANALYZE_QUERY] Analyzing query: 推荐几篇机器学习相关的论文
+2026-02-09 18:22:03,305 - src.agent.agent - INFO - [ANALYZE_QUERY] Error: get_prompt() takes 1 positional argument but 2 were given, retry=1
+2026-02-09 18:22:03,305 - src.agent.agent - INFO - [ANALYZE_QUERY] Analyzing query: 推荐几篇机器学习相关的论文
+2026-02-09 18:22:03,305 - src.agent.agent - INFO - [ANALYZE_QUERY] Error: get_prompt() takes 1 positional argument but 2 were given, retry=2
+2026-02-09 18:22:03,305 - src.agent.agent - INFO - [ANALYZE_QUERY] Analyzing query: 推荐几篇机器学习相关的论文
+2026-02-09 18:22:03,305 - src.agent.agent - INFO - [ANALYZE_QUERY] Error: get_prompt() takes 1 positional argument but 2 were given, retry=3
+2026-02-09 18:22:03,305 - src.agent.agent - INFO - [FAILED] Max retries reached, giving up
+2026-02-09 18:22:03,305 - src.agent.agent - INFO - [FAILED] Agent execution completed
+2026-02-09 18:25:16,669 - src.agent.agent - INFO - [ANALYZE_QUERY] Analyzing query: 推荐几篇机器学习相关的论文
+2026-02-09 18:25:27,930 - src.agent.agent - INFO - [ANALYZE_QUERY] Query analysis text: 好的，我现在要分析用户的查询“推荐几篇机器学习相关的论文”。首先，我需要确定查询的类型。用户在请求论文推荐，这明显属于学术研究的范畴，所以query_type应该是“学术研究”。
+
+接下来是提取关键词。查询中明确提到了“推荐”和“机器学习”，以及“论文”，这些都是核心词汇。所以keywords应该包括“推荐”、“机器学习”、“论文”。
+
+然后是用户意图。用户希望获得一些关于机器学习的论文推荐，可能是为了学习最新技术或者进行研究。因此，intent可以描述为“用户希望获取与机器学习领域相关的学术论文推荐，用于学习或研究”。
+
+关于复杂度评估，用户只是简单地请求推荐论文，没有具体说明领域、时间范围或特定主题，因此复杂度应该是“简单”。
+
+是否需要外部数据？因为推荐论文需要引用外部的学术资源或数据库，所以needs_external_data应该是true。
+
+最后是所属领域。机器学习属于计算机科学的一个分支，所以domain应该是“计算机科学”。
+
+现在把这些整理成JSON格式，确保字段和值都准确无误。
+```json
+{
+  "query_type": "学术研究",
+  "keywords": ["推荐", "机器学习", "论文"],
+  "intent": "用户希望获取与机器学习领域相关的学术论文推荐，用于学习或研究",
+  "complexity": "简单",
+  "needs_external_data": true,
+  "domain": "计算机科学"
+}
+```
+2026-02-09 18:25:27,931 - src.agent.agent - INFO - [ANALYZE_QUERY] Query analysis: {'query_type': '学术研究', 'keywords': ['推荐', '机器学习', '论文'], 'intent': '用户希望获取与机器学习领域相关的学术论文推荐，用于学习或研究', 'complexity': '简单', 'needs_external_data': True, 'domain': '计算机科学'}
+2026-02-09 18:25:27,931 - src.agent.agent - INFO - [DECIDE_ACTION] Deciding action based on query analysis
+2026-02-09 18:25:56,790 - src.agent.agent - INFO - [DECIDE_ACTION] LLM decision text: 好的，我现在需要根据用户的查询分析结果来决定是否使用外部工具，以及选择哪个工具和参数。用户的原始查询是“推荐几篇机器学习相关的论文”。首先，我看看查询分析的结果：
+
+- 类型是学术研究，意图是获取机器学习领域的论文推荐，用于学习或研究。关键词包括推荐、机器学习、论文，领域是计算机科学，复杂度简单，但需要外部数据。
+
+接下来，我需要看看可用的工具列表：
+
+1. RAG系统：适合从本地知识库检索信息，适用于学术研究和技术问题，但没有参数，自动使用查询。
+2. arXiv搜索工具：专门搜索学术论文，适用于计算机科学等领域，可以指定关键词和最大结果数。
+3. Wikipedia：用于百科知识，适合概念解释，不太适合找论文。
+4. Web搜索：通用搜索，适合其他情况。
+
+用户需要的是论文推荐，而且领域明确是计算机科学的机器学习。arXiv是专门针对学术论文的，而且可以指定关键词“机器学习”和返回数量，比如5篇。RAG系统虽然也能处理学术研究，但可能不如arXiv专业，且arXiv直接返回论文列表更符合需求。Wikipedia和Web搜索不太适合，因为Wikipedia不是论文库，而Web搜索范围太广，结果可能不够精准。
+
+所以，最佳选择是arXiv搜索工具，参数是keyword: "machine learning"和max_results: 5，这样可以直接返回相关的机器学习论文列表。
+```json
+{
+  "use_tool": true,
+  "tool_name": "arxiv",
+  "tool_params": {
+    "keyword": "machine learning",
+    "max_results": 5
+  },
+  "reason": "用户的查询明确要求推荐机器学习领域的学术论文，arXiv是专门针对学术论文的搜索工具，适用于计算机科学领域，能够直接返回符合需求的论文列表。指定'machine learning'关键词和5篇结果数量可以精准满足推荐需求。"
+}
+```
+2026-02-09 18:25:56,791 - src.agent.agent - INFO - [DECIDE_ACTION] LLM decision: {'use_tool': True, 'tool_name': 'arxiv', 'tool_params': {'keyword': 'machine learning', 'max_results': 5}, 'reason': "用户的查询明确要求推荐机器学习领域的学术论文，arXiv是专门针对学术论文的搜索工具，适用于计算机科学领域，能够直接返回符合需求的论文列表。指定'machine learning'关键词和5篇结果数量可以精准满足推荐需求。"}
+2026-02-09 18:25:56,791 - src.agent.agent - INFO - [DECIDE_ACTION] Decision: Use tool arxiv with params {'keyword': 'machine learning', 'max_results': 5}
+2026-02-09 18:25:56,791 - src.agent.agent - INFO - [GENERATE_RESPONSE] Generating final response
+2026-02-09 18:25:56,969 - src.agent.agent - INFO - [GENERATE_RESPONSE] Executing tool search: arxiv with params {'keyword': 'machine learning', 'max_results': 5}
+2026-02-09 18:25:59,835 - src.agent.agent - INFO - [GENERATE_RESPONSE] arXiv搜索成功，使用中文关键词: machine learning
+2026-02-09 18:25:59,835 - src.agent.agent - INFO - [GENERATE_RESPONSE] External tool: arxiv, Search Results: {'success': True, 'source': 'arXiv', 'keyword': 'machine learning', 'total_results': 5, 'papers': [{'title': 'Changing Data Sources in the Age of Machine Learning for Official Statistics', 'authors': ['Cedric De Boom', 'Michael Reusens'], 'summary': 'Data science has become increasingly essential for the production of official statistics, as it enables the automated collection, processing, and analysis of large amounts of data. With such data science practices in place, it enables more timely, more insightful and more flexible reporting. However, the quality and integrity of data-science-driven statistics rely on the accuracy and reliability of the data sources and the machine learning techniques that support them. In particular, changes in data sources are inevitable to occur and pose significant risks that are crucial to address in the context of machine learning for official statistics.\n  This paper gives an overview of the main risks, liabilities, and uncertainties associated with changing data sources in the context of machine learning for official statistics. We provide a checklist of the most prevalent origins and causes of changing data sources; not only on a technical level but also regarding ownership, ethics, regulation, and public perception. Next, we highlight the repercussions of changing data sources on statistical reporting. These include technical effects such as concept drift, bias, availability, validity, accuracy and completeness, but also the neutrality and potential discontinuation of the statistical offering. We offer a few important precautionary measures, such as enhancing robustness in both data sourcing and statistical techniques, and thorough monitoring. In doing so, machine learning-based official statistics can maintain integrity, reliability, consistency, and relevance in policy-making, decision-making, and public discourse.', 'published': '2023-06-07', 'link': 'https://arxiv.org/pdf/2306.04338v1', 'arxiv_id': '2306.04338v1', 'category': 'stat.ML'}, {'title': 'DOME: Recommendations for supervised machine learning validation in biology', 'authors': ['Ian Walsh', 'Dmytro Fishman', 'Dario Garcia-Gasulla', 'Tiina Titma', 'Gianluca Pollastri', 'The ELIXIR Machine Learning focus group', 'Jen Harrow', 'Fotis E. Psomopoulos', 'Silvio C. E. Tosatto'], 'summary': 'Modern biology frequently relies on machine learning to provide predictions and improve decision processes. There have been recent calls for more scrutiny on machine learning performance and possible limitations. Here we present a set of community-wide recommendations aiming to help establish standards of supervised machine learning validation in biology. Adopting a structured methods description for machine learning based on data, optimization, model, evaluation (DOME) will aim to help both reviewers and readers to better understand and assess the performance and limitations of a method or outcome. The recommendations are formulated as questions to anyone wishing to pursue implementation of a machine learning algorithm. Answers to these questions can be easily included in the supplementary material of published papers.', 'published': '2020-06-25', 'link': 'https://arxiv.org/pdf/2006.16189v4', 'arxiv_id': '2006.16189v4', 'category': 'q-bio.OT'}, {'title': 'Learning Curves for Decision Making in Supervised Machine Learning: A Survey', 'authors': ['Felix Mohr', 'Jan N. van Rijn'], 'summary': 'Learning curves are a concept from social sciences that has been adopted in the context of machine learning to assess the performance of a learning algorithm with respect to a certain resource, e.g., the number of training examples or the number of training iterations. Learning curves have important applications in several machine learning contexts, most notably in data acquisition, early stopping of model training, and model selection. For instance, learning curves can be used to model the performance of the combination of an algorithm and its hyperparameter configuration, providing insights into their potential suitability at an early stage and often expediting the algorithm selection process. Various learning curve models have been proposed to use learning curves for decision making. Some of these models answer the binary decision question of whether a given algorithm at a certain budget will outperform a certain reference performance, whereas more complex models predict the entire learning curve of an algorithm. We contribute a framework that categorises learning curve approaches using three criteria: the decision-making situation they address, the intrinsic learning curve question they answer and the type of resources they use. We survey papers from the literature and classify them into this framework.', 'published': '2022-01-28', 'link': 'https://arxiv.org/pdf/2201.12150v2', 'arxiv_id': '2201.12150v2', 'category': 'cs.LG'}, {'title': 'Active learning for data streams: a survey', 'authors': ['Davide Cacciarelli', 'Murat Kulahci'], 'summary': 'Online active learning is a paradigm in machine learning that aims to select the most informative data points to label from a data stream. The problem of minimizing the cost associated with collecting labeled observations has gained a lot of attention in recent years, particularly in real-world applications where data is only available in an unlabeled form. Annotating each observation can be time-consuming and costly, making it difficult to obtain large amounts of labeled data. To overcome this issue, many active learning strategies have been proposed in the last decades, aiming to select the most informative observations for labeling in order to improve the performance of machine learning models. These approaches can be broadly divided into two categories: static pool-based and stream-based active learning. Pool-based active learning involves selecting a subset of observations from a closed pool of unlabeled data, and it has been the focus of many surveys and literature reviews. However, the growing availability of data streams has led to an increase in the number of approaches that focus on online active learning, which involves continuously selecting and labeling observations as they arrive in a stream. This work aims to provide an overview of the most recently proposed approaches for selecting the most informative observations from data streams in real time. We review the various techniques that have been proposed and discuss their strengths and limitations, as well as the challenges and opportunities that exist in this area of research.', 'published': '2023-02-17', 'link': 'https://arxiv.org/pdf/2302.08893v4', 'arxiv_id': '2302.08893v4', 'category': 'stat.ML'}, {'title': 'Physics-Inspired Interpretability Of Machine Learning Models', 'authors': ['Maximilian P Niroomand', 'David J Wales'], 'summary': 'The ability to explain decisions made by machine learning models remains one of the most significant hurdles towards widespread adoption of AI in highly sensitive areas such as medicine, cybersecurity or autonomous driving. Great interest exists in understanding which features of the input data prompt model decision making. In this contribution, we propose a novel approach to identify relevant features of the input data, inspired by methods from the energy landscapes field, developed in the physical sciences. By identifying conserved weights within groups of minima of the loss landscapes, we can identify the drivers of model decision making. Analogues to this idea exist in the molecular sciences, where coordinate invariants or order parameters are employed to identify critical features of a molecule. However, no such approach exists for machine learning loss landscapes. We will demonstrate the applicability of energy landscape methods to machine learning models and give examples, both synthetic and from the real world, for how these methods can help to make models more interpretable.', 'published': '2023-04-05', 'link': 'https://arxiv.org/pdf/2304.02381v2', 'arxiv_id': '2304.02381v2', 'category': 'cs.LG'}], 'timestamp': '2026-02-09T18:25:59.835489'}
+2026-02-09 18:25:59,836 - src.agent.agent - INFO - [GENERATE_RESPONSE] External search completed using tool: arxiv
+2026-02-09 18:25:59,836 - src.agent.agent - INFO - [DONE] Agent execution completed

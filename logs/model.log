@@ -1,0 +1,797 @@
+2026-02-09 17:40:55,700 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 17:40:55,701 - INFO - LLM调用记录
+2026-02-09 17:40:55,702 - INFO - 时间戳: 2026-02-09T17:40:55.701578
+2026-02-09 17:40:55,702 - INFO - Temperature: 0.7
+2026-02-09 17:40:55,704 - INFO - 消息内容:
+[system]: 你是一位专业的学术搜索专家，能够为学术查询生成相关的扩展查询和关键词。
+[user]: 请为以下学术查询生成相关的扩展查询：
+
+原始查询：这篇文章的主题是什么
+
+请生成5-8个相关的查询变体，每个变体应该：
+1. 从不同角度探索相同或相关主题
+2. 使用不同的关键词和表达方式
+3. 涵盖更广泛或更具体的搜索范围
+4. 保持学术性和专业性
+
+请以JSON格式返回，包含以下字段：
+- original_query: 原始查询
+- expanded_queries: 扩展查询列表
+- suggested_keywords: 建议的关键词列表
+- search_categories: 建议的搜索类别
+
+2026-02-09 17:40:55,707 - INFO - --------------------------------------------------
+2026-02-09 17:41:18,803 - INFO - LLM调用成功，响应长度: 1405 字符
+2026-02-09 17:41:18,804 - INFO - ==================================================
+2026-02-09 17:41:43,208 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 17:41:43,209 - INFO - LLM调用记录
+2026-02-09 17:41:43,209 - INFO - 时间戳: 2026-02-09T17:41:43.209270
+2026-02-09 17:41:43,210 - INFO - Temperature: 0.7
+2026-02-09 17:41:43,210 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: With the right tools, workforce, technological advances, mindset, and legislative support, these challenges can and
+should be manageable. The most challenging piece of the puzzle, however – and one that is more than often ignored –
+is the lack of control you can exert over the data sources that are externally gathered. As a national statistics agency,
+traditionally, survey data and administr...
+2026-02-09 17:41:43,211 - INFO - --------------------------------------------------
+2026-02-09 17:41:50,949 - INFO - LLM调用成功，响应长度: 1244 字符
+2026-02-09 17:41:50,950 - INFO - ==================================================
+2026-02-09 17:41:50,963 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 17:41:50,964 - INFO - LLM调用记录
+2026-02-09 17:41:50,965 - INFO - 时间戳: 2026-02-09T17:41:50.964371
+2026-02-09 17:41:50,966 - INFO - Temperature: 0.7
+2026-02-09 17:41:50,966 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: Risk analysis – Performing a risk analysis before incorporating a new data source is an essential step in mitigating
+the impact of changes in data sources. This analysis involves identifying the potential risks associated with the data
+source, which we have covered in Section 3.1. The analysis should be comprehensive, considering both technical and
+non-technical aspects of the data source, a...
+2026-02-09 17:41:50,968 - INFO - --------------------------------------------------
+2026-02-09 17:42:02,220 - INFO - LLM调用成功，响应长度: 1656 字符
+2026-02-09 17:42:02,221 - INFO - ==================================================
+2026-02-09 17:42:02,223 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 17:42:02,224 - INFO - LLM调用记录
+2026-02-09 17:42:02,224 - INFO - 时间戳: 2026-02-09T17:42:02.224535
+2026-02-09 17:42:02,224 - INFO - Temperature: 0.7
+2026-02-09 17:42:02,225 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: machine learning models, which may impact their performance if not adequately addressed, especially when black-box
+models need to be replaced by more interpretative variants [ 17,18,19]. Finally, public trust can be significantly affected.
+If stakeholders perceive that machine learning is being used inappropriately or unethically, they may lose faith in the
+integrity and reliability of offic...
+2026-02-09 17:42:02,227 - INFO - --------------------------------------------------
+2026-02-09 17:42:15,941 - INFO - LLM调用成功，响应长度: 1434 字符
+2026-02-09 17:42:15,942 - INFO - ==================================================
+2026-02-09 17:42:15,945 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 17:42:15,948 - INFO - LLM调用记录
+2026-02-09 17:42:15,949 - INFO - 时间戳: 2026-02-09T17:42:15.948538
+2026-02-09 17:42:15,950 - INFO - Temperature: 0.7
+2026-02-09 17:42:15,951 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: CHANGING DATA SOURCES IN THE AGE OF
+MACHINE LEARNING
+FOR OFFICIAL STATISTICS
+PRESENTED AT UNECE M ACHINE LEARNING FOR OFFICIAL STATISTICS WORKSHOP 2023
+Cedric De Boom
+Statistics Flanders
+Belgium
+cedric.deboom@vlaanderen.be
+Michael Reusens
+Statistics Flanders
+Belgium
+michael.reusens@vlaanderen.be
+June 6, 2023
+ABSTRACT
+Data science has become increasingly essential for the production of offici...
+2026-02-09 17:42:15,951 - INFO - --------------------------------------------------
+2026-02-09 17:42:18,915 - INFO - LLM调用成功，响应长度: 161 字符
+2026-02-09 17:42:18,915 - INFO - ==================================================
+2026-02-09 17:42:18,919 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 17:42:18,920 - INFO - LLM调用记录
+2026-02-09 17:42:18,920 - INFO - 时间戳: 2026-02-09T17:42:18.920395
+2026-02-09 17:42:18,922 - INFO - Temperature: 0.7
+2026-02-09 17:42:18,922 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: well as challenges related to explainability, accuracy, reproducibility, timeliness, and cost effectiveness [ 6]. As statistical
+agencies grapple with these challenges, it is essential to ensure that the benefits of machine learning are balanced
+against the risks and that the resulting insights are both accurate and representative. In this paper, we explore the
+changing data sources in the a...
+2026-02-09 17:42:18,927 - INFO - --------------------------------------------------
+2026-02-09 17:42:22,392 - INFO - LLM调用成功，响应长度: 175 字符
+2026-02-09 17:42:22,396 - INFO - ==================================================
+2026-02-09 17:42:22,398 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 17:42:22,399 - INFO - LLM调用记录
+2026-02-09 17:42:22,400 - INFO - 时间戳: 2026-02-09T17:42:22.399367
+2026-02-09 17:42:22,401 - INFO - Temperature: 0.7
+2026-02-09 17:42:22,402 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: regulations or standards. Furthermore, changes in business requirements or strategy may also lead to changes in API
+endpoints. For instance, a company may introduce new products or services, modify their existing offerings, or change
+their pricing.
+A recent, telling example is the Twitter API. In 2021, Twitter launched version 2 of its popular API that introduced
+many changes in endpoints, d...
+2026-02-09 17:42:22,404 - INFO - --------------------------------------------------
+2026-02-09 17:42:42,263 - INFO - LLM调用成功，响应长度: 1498 字符
+2026-02-09 17:42:42,264 - INFO - ==================================================
+2026-02-09 17:42:42,268 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 17:42:42,274 - INFO - LLM调用记录
+2026-02-09 17:42:42,276 - INFO - 时间戳: 2026-02-09T17:42:42.274551
+2026-02-09 17:42:42,276 - INFO - Temperature: 0.7
+2026-02-09 17:42:42,280 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: and careful planning with a horizon of multiple years. To end on a positive note, despite the challenges associated with
+changing data sources, machine learning offers many opportunities for official statistics. By being aware of the risks
+and taking necessary precautions, statistical agencies can leverage these opportunities while maintaining the integrity
+and reliability of their data-driv...
+2026-02-09 17:42:42,283 - INFO - --------------------------------------------------
+2026-02-09 17:42:54,381 - INFO - LLM调用成功，响应长度: 1230 字符
+2026-02-09 17:42:54,384 - INFO - ==================================================
+2026-02-09 17:42:54,387 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 17:42:54,388 - INFO - LLM调用记录
+2026-02-09 17:42:54,390 - INFO - 时间戳: 2026-02-09T17:42:54.388514
+2026-02-09 17:42:54,392 - INFO - Temperature: 0.7
+2026-02-09 17:42:54,426 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: incorporating machine learning into official statistical production, one can benefit from the strengths of both approaches
+and make more informed decisions based on the most current and accurate data [10].
+2.2 External data sources
+Let’s focus on the data sources that will power such machine learning models. Their nature, size, structure,
+frequency... can be vastly different, they must typic...
+2026-02-09 17:42:54,446 - INFO - --------------------------------------------------
+2026-02-09 17:43:03,678 - INFO - LLM调用成功，响应长度: 1008 字符
+2026-02-09 17:43:03,679 - INFO - ==================================================
+2026-02-09 17:43:03,699 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 17:43:03,703 - INFO - LLM调用记录
+2026-02-09 17:43:03,703 - INFO - 时间戳: 2026-02-09T17:43:03.703146
+2026-02-09 17:43:03,704 - INFO - Temperature: 0.7
+2026-02-09 17:43:03,704 - INFO - 消息内容:
+[system]: 你是一位知识渊博的助手，能够基于提供的上下文信息准确回答用户问题。
+[user]: 基于以下上下文信息回答用户的问题：
+
+上下文：
+With the right tools, workforce, technological advances, mindset, and legislative support, these challenges can and
+should be manageable. The most challenging piece of the puzzle, however – and one that is more than often ignored –
+is the lack of control you can exert over the data sources that are externally gathered. As a national statistics agency,
+traditionally, survey data and administrative records that power official statistics are completely under your own control...
+2026-02-09 17:43:03,709 - INFO - --------------------------------------------------
+2026-02-09 17:43:24,668 - INFO - LLM调用成功，响应长度: 1192 字符
+2026-02-09 17:43:24,669 - INFO - ==================================================
+2026-02-09 17:43:24,677 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 17:43:24,677 - INFO - LLM调用记录
+2026-02-09 17:43:24,677 - INFO - 时间戳: 2026-02-09T17:43:24.677497
+2026-02-09 17:43:24,678 - INFO - Temperature: 0.7
+2026-02-09 17:43:24,679 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the quality of the following answer based on the provided question and context.
+
+Question: 这篇文章的主题是什么
+
+Context: With the right tools, workforce, technological advances, mindset, and legislative support, these challenges can and
+should be manageable. The most challenging piece of the puzzle, however – and one that is more than often ignored –
+is the lack of control you can exert over the data sources that are externally gathered. As a national statistics agency,
+traditionally, sur...
+2026-02-09 17:43:24,685 - INFO - --------------------------------------------------
+2026-02-09 17:43:27,831 - INFO - LLM调用成功，响应长度: 153 字符
+2026-02-09 17:43:27,833 - INFO - ==================================================
+2026-02-09 17:49:11,023 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 17:49:11,024 - INFO - LLM调用记录
+2026-02-09 17:49:11,024 - INFO - 时间戳: 2026-02-09T17:49:11.024497
+2026-02-09 17:49:11,024 - INFO - Temperature: 0.7
+2026-02-09 17:49:11,024 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the quality of the following answer based on the provided question and context.
+
+Question: 这篇文章的主题是什么
+
+Context: 机器学习是人工智能的一个重要分支...
+
+Answer: 机器学习是一门研究如何让计算机通过数据自动学习和改进的学科。
+
+Please provide a score from 1 to 5 for each of the following criteria:
+
+1. Answer Relevance (1-5): How well does the answer address the question and use the provided context?
+2. Answer Correctness (1-5): How factually accurate is the answer based on the context? (Only if expected answer is provided)
+3. Answer ...
+2026-02-09 17:49:11,028 - INFO - --------------------------------------------------
+2026-02-09 17:49:27,810 - ERROR - LLM调用失败: Request timed out.
+2026-02-09 17:53:24,548 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 17:53:24,550 - INFO - LLM调用记录
+2026-02-09 17:53:24,550 - INFO - 时间戳: 2026-02-09T17:53:24.550042
+2026-02-09 17:53:24,550 - INFO - Temperature: 0.7
+2026-02-09 17:53:24,550 - INFO - 消息内容:
+[system]: 你是一位专业的学术搜索专家，能够为学术查询生成相关的扩展查询和关键词。
+[user]: 请为以下学术查询生成相关的扩展查询：
+
+原始查询：这篇文章的主题是什么
+
+请生成5-8个相关的查询变体，每个变体应该：
+1. 从不同角度探索相同或相关主题
+2. 使用不同的关键词和表达方式
+3. 涵盖更广泛或更具体的搜索范围
+4. 保持学术性和专业性
+
+请以JSON格式返回，包含以下字段：
+- original_query: 原始查询
+- expanded_queries: 扩展查询列表
+- suggested_keywords: 建议的关键词列表
+- search_categories: 建议的搜索类别
+
+2026-02-09 17:53:24,552 - INFO - --------------------------------------------------
+2026-02-09 17:54:09,984 - INFO - LLM调用成功，响应长度: 1068 字符
+2026-02-09 17:54:09,984 - INFO - ==================================================
+2026-02-09 17:54:21,908 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 17:54:21,908 - INFO - LLM调用记录
+2026-02-09 17:54:21,909 - INFO - 时间戳: 2026-02-09T17:54:21.908619
+2026-02-09 17:54:21,909 - INFO - Temperature: 0.7
+2026-02-09 17:54:21,910 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: With the right tools, workforce, technological advances, mindset, and legislative support, these challenges can and
+should be manageable. The most challenging piece of the puzzle, however – and one that is more than often ignored –
+is the lack of control you can exert over the data sources that are externally gathered. As a national statistics agency,
+traditionally, survey data and administr...
+2026-02-09 17:54:21,910 - INFO - --------------------------------------------------
+2026-02-09 17:54:57,192 - INFO - LLM调用成功，响应长度: 1389 字符
+2026-02-09 17:54:57,195 - INFO - ==================================================
+2026-02-09 17:54:57,198 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 17:54:57,199 - INFO - LLM调用记录
+2026-02-09 17:54:57,202 - INFO - 时间戳: 2026-02-09T17:54:57.199714
+2026-02-09 17:54:57,203 - INFO - Temperature: 0.7
+2026-02-09 17:54:57,205 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: Risk analysis – Performing a risk analysis before incorporating a new data source is an essential step in mitigating
+the impact of changes in data sources. This analysis involves identifying the potential risks associated with the data
+source, which we have covered in Section 3.1. The analysis should be comprehensive, considering both technical and
+non-technical aspects of the data source, a...
+2026-02-09 17:54:57,211 - INFO - --------------------------------------------------
+2026-02-09 17:55:12,653 - INFO - LLM调用成功，响应长度: 1371 字符
+2026-02-09 17:55:12,654 - INFO - ==================================================
+2026-02-09 17:55:12,659 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 17:55:12,660 - INFO - LLM调用记录
+2026-02-09 17:55:12,661 - INFO - 时间戳: 2026-02-09T17:55:12.660662
+2026-02-09 17:55:12,662 - INFO - Temperature: 0.7
+2026-02-09 17:55:12,663 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: machine learning models, which may impact their performance if not adequately addressed, especially when black-box
+models need to be replaced by more interpretative variants [ 17,18,19]. Finally, public trust can be significantly affected.
+If stakeholders perceive that machine learning is being used inappropriately or unethically, they may lose faith in the
+integrity and reliability of offic...
+2026-02-09 17:55:12,667 - INFO - --------------------------------------------------
+2026-02-09 17:55:40,347 - INFO - LLM调用成功，响应长度: 1478 字符
+2026-02-09 17:55:40,348 - INFO - ==================================================
+2026-02-09 17:55:40,350 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 17:55:40,351 - INFO - LLM调用记录
+2026-02-09 17:55:40,351 - INFO - 时间戳: 2026-02-09T17:55:40.351507
+2026-02-09 17:55:40,352 - INFO - Temperature: 0.7
+2026-02-09 17:55:40,355 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: CHANGING DATA SOURCES IN THE AGE OF
+MACHINE LEARNING
+FOR OFFICIAL STATISTICS
+PRESENTED AT UNECE M ACHINE LEARNING FOR OFFICIAL STATISTICS WORKSHOP 2023
+Cedric De Boom
+Statistics Flanders
+Belgium
+cedric.deboom@vlaanderen.be
+Michael Reusens
+Statistics Flanders
+Belgium
+michael.reusens@vlaanderen.be
+June 6, 2023
+ABSTRACT
+Data science has become increasingly essential for the production of offici...
+2026-02-09 17:55:40,358 - INFO - --------------------------------------------------
+2026-02-09 17:55:51,561 - INFO - LLM调用成功，响应长度: 86 字符
+2026-02-09 17:55:51,563 - INFO - ==================================================
+2026-02-09 17:55:51,565 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 17:55:51,566 - INFO - LLM调用记录
+2026-02-09 17:55:51,567 - INFO - 时间戳: 2026-02-09T17:55:51.566907
+2026-02-09 17:55:51,567 - INFO - Temperature: 0.7
+2026-02-09 17:55:51,568 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: well as challenges related to explainability, accuracy, reproducibility, timeliness, and cost effectiveness [ 6]. As statistical
+agencies grapple with these challenges, it is essential to ensure that the benefits of machine learning are balanced
+against the risks and that the resulting insights are both accurate and representative. In this paper, we explore the
+changing data sources in the a...
+2026-02-09 17:55:51,569 - INFO - --------------------------------------------------
+2026-02-09 17:56:36,724 - INFO - LLM调用成功，响应长度: 1102 字符
+2026-02-09 17:56:36,724 - INFO - ==================================================
+2026-02-09 17:56:36,727 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 17:56:36,727 - INFO - LLM调用记录
+2026-02-09 17:56:36,728 - INFO - 时间戳: 2026-02-09T17:56:36.727034
+2026-02-09 17:56:36,728 - INFO - Temperature: 0.7
+2026-02-09 17:56:36,729 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: regulations or standards. Furthermore, changes in business requirements or strategy may also lead to changes in API
+endpoints. For instance, a company may introduce new products or services, modify their existing offerings, or change
+their pricing.
+A recent, telling example is the Twitter API. In 2021, Twitter launched version 2 of its popular API that introduced
+many changes in endpoints, d...
+2026-02-09 17:56:36,729 - INFO - --------------------------------------------------
+2026-02-09 17:57:01,644 - INFO - LLM调用成功，响应长度: 1590 字符
+2026-02-09 17:57:01,645 - INFO - ==================================================
+2026-02-09 17:57:01,646 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 17:57:01,646 - INFO - LLM调用记录
+2026-02-09 17:57:01,647 - INFO - 时间戳: 2026-02-09T17:57:01.646760
+2026-02-09 17:57:01,647 - INFO - Temperature: 0.7
+2026-02-09 17:57:01,647 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: and careful planning with a horizon of multiple years. To end on a positive note, despite the challenges associated with
+changing data sources, machine learning offers many opportunities for official statistics. By being aware of the risks
+and taking necessary precautions, statistical agencies can leverage these opportunities while maintaining the integrity
+and reliability of their data-driv...
+2026-02-09 17:57:01,648 - INFO - --------------------------------------------------
+2026-02-09 17:57:26,492 - INFO - LLM调用成功，响应长度: 1677 字符
+2026-02-09 17:57:26,492 - INFO - ==================================================
+2026-02-09 17:57:26,493 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 17:57:26,493 - INFO - LLM调用记录
+2026-02-09 17:57:26,493 - INFO - 时间戳: 2026-02-09T17:57:26.493809
+2026-02-09 17:57:26,494 - INFO - Temperature: 0.7
+2026-02-09 17:57:26,494 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: incorporating machine learning into official statistical production, one can benefit from the strengths of both approaches
+and make more informed decisions based on the most current and accurate data [10].
+2.2 External data sources
+Let’s focus on the data sources that will power such machine learning models. Their nature, size, structure,
+frequency... can be vastly different, they must typic...
+2026-02-09 17:57:26,494 - INFO - --------------------------------------------------
+2026-02-09 17:58:01,307 - INFO - LLM调用成功，响应长度: 1647 字符
+2026-02-09 17:58:01,307 - INFO - ==================================================
+2026-02-09 17:58:01,315 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 17:58:01,315 - INFO - LLM调用记录
+2026-02-09 17:58:01,316 - INFO - 时间戳: 2026-02-09T17:58:01.315854
+2026-02-09 17:58:01,316 - INFO - Temperature: 0.7
+2026-02-09 17:58:01,316 - INFO - 消息内容:
+[system]: 你是一位知识渊博的助手，能够基于提供的上下文信息准确回答用户问题。
+[user]: 基于以下上下文信息回答用户的问题：
+
+上下文：
+CHANGING DATA SOURCES IN THE AGE OF
+MACHINE LEARNING
+FOR OFFICIAL STATISTICS
+PRESENTED AT UNECE M ACHINE LEARNING FOR OFFICIAL STATISTICS WORKSHOP 2023
+Cedric De Boom
+Statistics Flanders
+Belgium
+cedric.deboom@vlaanderen.be
+Michael Reusens
+Statistics Flanders
+Belgium
+michael.reusens@vlaanderen.be
+June 6, 2023
+ABSTRACT
+Data science has become increasingly essential for the production of official statistics, as it enables
+the automated collection, processing, and analysis of...
+2026-02-09 17:58:01,317 - INFO - --------------------------------------------------
+2026-02-09 17:58:38,749 - INFO - LLM调用成功，响应长度: 1248 字符
+2026-02-09 17:58:38,750 - INFO - ==================================================
+2026-02-09 17:58:38,758 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 17:58:38,759 - INFO - LLM调用记录
+2026-02-09 17:58:38,761 - INFO - 时间戳: 2026-02-09T17:58:38.759896
+2026-02-09 17:58:38,762 - INFO - Temperature: 0.7
+2026-02-09 17:58:38,763 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the quality of the following answer based on the provided question and context.
+
+Question: 这篇文章的主题是什么
+
+Context: CHANGING DATA SOURCES IN THE AGE OF
+MACHINE LEARNING
+FOR OFFICIAL STATISTICS
+PRESENTED AT UNECE M ACHINE LEARNING FOR OFFICIAL STATISTICS WORKSHOP 2023
+Cedric De Boom
+Statistics Flanders
+Belgium
+cedric.deboom@vlaanderen.be
+Michael Reusens
+Statistics Flanders
+Belgium
+michael.reusens@vlaanderen.be
+June 6, 2023
+ABSTRACT
+Data science has become increasingly essential for th...
+2026-02-09 17:58:38,766 - INFO - --------------------------------------------------
+2026-02-09 17:58:45,646 - INFO - LLM调用成功，响应长度: 169 字符
+2026-02-09 17:58:45,648 - INFO - ==================================================
+2026-02-09 18:03:03,778 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 18:03:03,778 - INFO - LLM调用记录
+2026-02-09 18:03:03,779 - INFO - 时间戳: 2026-02-09T18:03:03.778191
+2026-02-09 18:03:03,780 - INFO - Temperature: 0.7
+2026-02-09 18:03:03,780 - INFO - 消息内容:
+[system]: 你是一位专业的学术论文分析专家，能够准确理解和分析各种学术论文。
+[user]: 请对以下学术论文内容进行详细总结，包括以下方面：
+
+1. 基础信息（标题、作者、发表时间等）
+2. 摘要
+3. 研究的主要内容
+4. 相关工作
+5. 使用的研究方法
+6. 得出的结论
+7. 实验对比及数据来源
+
+论文内容：
+CHANGING DATA SOURCES IN THE AGE OF
+MACHINE LEARNING
+FOR OFFICIAL STATISTICS
+PRESENTED AT UNECE M ACHINE LEARNING FOR OFFICIAL STATISTICS WORKSHOP 2023
+Cedric De Boom
+Statistics Flanders
+Belgium
+cedric.deboom@vlaanderen.be
+Michael Reusens
+Statistics Flanders
+Belgium
+michael.reusens@vlaanderen.be
+June 6, 2023
+ABSTRACT
+Data science has become increasingly essential for the production of ...
+2026-02-09 18:03:03,783 - INFO - --------------------------------------------------
+2026-02-09 18:03:43,529 - INFO - LLM调用成功，响应长度: 2412 字符
+2026-02-09 18:03:43,529 - INFO - ==================================================
+2026-02-09 18:25:16,691 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 18:25:16,693 - INFO - LLM调用记录
+2026-02-09 18:25:16,693 - INFO - 时间戳: 2026-02-09T18:25:16.693201
+2026-02-09 18:25:16,693 - INFO - Temperature: 0.7
+2026-02-09 18:25:16,694 - INFO - 消息内容:
+[system]: 你是一位专业的查询分析专家，能够准确分析用户查询的意图和需求。
+[user]: 请分析以下用户查询，提取关键信息：
+
+查询：推荐几篇机器学习相关的论文
+
+请以JSON格式返回分析结果，包含以下字段：
+- query_type: 查询类型（学术研究、技术问题、一般知识、需要RAG等）
+- keywords: 关键词列表
+- intent: 用户意图描述
+- complexity: 复杂度评估（简单、中等、复杂）
+- needs_external_data: 是否需要外部数据支持（true/false）
+- domain: 所属领域（如：计算机科学、数学、物理等）
+
+2026-02-09 18:25:16,697 - INFO - --------------------------------------------------
+2026-02-09 18:25:27,928 - INFO - LLM调用成功，响应长度: 651 字符
+2026-02-09 18:25:27,930 - INFO - ==================================================
+2026-02-09 18:25:27,931 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 18:25:27,932 - INFO - LLM调用记录
+2026-02-09 18:25:27,933 - INFO - 时间戳: 2026-02-09T18:25:27.932748
+2026-02-09 18:25:27,933 - INFO - Temperature: 0.7
+2026-02-09 18:25:27,937 - INFO - 消息内容:
+[system]: 你是一位智能决策专家，能够根据查询分析结果决定是否使用外部工具以及使用哪个工具。
+[user]: 基于以下查询分析结果，请决定是否需要使用外部工具，如果需要，使用哪个工具以及相应的参数：
+
+原始查询：推荐几篇机器学习相关的论文
+
+查询分析：
+- 类型：学术研究
+- 意图：用户希望获取与机器学习领域相关的学术论文推荐，用于学习或研究
+- 关键词：推荐, 机器学习, 论文
+- 领域：计算机科学
+- 复杂度：简单
+- 需要外部数据：True
+
+可用工具列表：
+1. RAG系统
+   - 用途：从本地知识库检索相关信息
+   - 适用场景：学术研究、技术问题、需要基于已有文档的查询
+   - 参数：无（自动使用查询）
+   - 返回：检索到的相关文档和生成的回答
+
+2. arXiv搜索工具
+   - 用途：搜索学术论文
+   - 适用场景：学术研究、技术问题、计算机科学、数学、物理等领域
+   - 参数：
+     - keyword: 搜索关键词
+     - max_results: 最大返回结果数量（1-10）
+   - 返回：相关学术论文列表
+
+3. Wikipedia搜索工具
+   - 用途：搜索百科知识
+   - 适用场景：概念解释、一般知识查询
+   - 参数：
+     -...
+2026-02-09 18:25:27,939 - INFO - --------------------------------------------------
+2026-02-09 18:25:56,789 - INFO - LLM调用成功，响应长度: 864 字符
+2026-02-09 18:25:56,790 - INFO - ==================================================
+2026-02-09 18:31:53,750 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 18:31:53,751 - INFO - LLM调用记录
+2026-02-09 18:31:53,752 - INFO - 时间戳: 2026-02-09T18:31:53.751100
+2026-02-09 18:31:53,752 - INFO - Temperature: 0.7
+2026-02-09 18:31:53,753 - INFO - 消息内容:
+[system]: 你是一位专业的学术论文分析专家，能够准确理解和分析各种学术论文。
+[user]: 请对以下学术论文内容进行详细总结，包括以下方面：
+
+1. 基础信息（标题、作者、发表时间等）
+2. 摘要
+3. 研究的主要内容
+4. 相关工作
+5. 使用的研究方法
+6. 得出的结论
+7. 实验对比及数据来源
+
+论文内容：
+CHANGING DATA SOURCES IN THE AGE OF
+MACHINE LEARNING
+FOR OFFICIAL STATISTICS
+PRESENTED AT UNECE M ACHINE LEARNING FOR OFFICIAL STATISTICS WORKSHOP 2023
+Cedric De Boom
+Statistics Flanders
+Belgium
+cedric.deboom@vlaanderen.be
+Michael Reusens
+Statistics Flanders
+Belgium
+michael.reusens@vlaanderen.be
+June 6, 2023
+ABSTRACT
+Data science has become increasingly essential for the production of ...
+2026-02-09 18:31:53,756 - INFO - --------------------------------------------------
+2026-02-09 18:33:56,416 - INFO - LLM调用成功，响应长度: 2334 字符
+2026-02-09 18:33:56,416 - INFO - ==================================================
+2026-02-09 18:34:17,508 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 18:34:17,521 - INFO - LLM调用记录
+2026-02-09 18:34:17,522 - INFO - 时间戳: 2026-02-09T18:34:17.521039
+2026-02-09 18:34:17,522 - INFO - Temperature: 0.7
+2026-02-09 18:34:17,522 - INFO - 消息内容:
+[system]: 你是一位专业的学术搜索专家，能够为学术查询生成相关的扩展查询和关键词。
+[user]: 请为以下学术查询生成相关的扩展查询：
+
+原始查询：这篇文章的主题是什么
+
+请生成5-8个相关的查询变体，每个变体应该：
+1. 从不同角度探索相同或相关主题
+2. 使用不同的关键词和表达方式
+3. 涵盖更广泛或更具体的搜索范围
+4. 保持学术性和专业性
+
+请以JSON格式返回，包含以下字段：
+- original_query: 原始查询
+- expanded_queries: 扩展查询列表
+- suggested_keywords: 建议的关键词列表
+- search_categories: 建议的搜索类别
+
+2026-02-09 18:34:17,523 - INFO - --------------------------------------------------
+2026-02-09 18:35:04,098 - INFO - LLM调用成功，响应长度: 1183 字符
+2026-02-09 18:35:04,099 - INFO - ==================================================
+2026-02-09 18:35:12,616 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 18:35:12,616 - INFO - LLM调用记录
+2026-02-09 18:35:12,616 - INFO - 时间戳: 2026-02-09T18:35:12.616385
+2026-02-09 18:35:12,616 - INFO - Temperature: 0.7
+2026-02-09 18:35:12,616 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: With the right tools, workforce, technological advances, mindset, and legislative support, these challenges can and
+should be manageable. The most challenging piece of the puzzle, however – and one that is more than often ignored –
+is the lack of control you can exert over the data sources that are externally gathered. As a national statistics agency,
+traditionally, survey data and administr...
+2026-02-09 18:35:12,617 - INFO - --------------------------------------------------
+2026-02-09 18:35:36,889 - INFO - LLM调用成功，响应长度: 1098 字符
+2026-02-09 18:35:36,890 - INFO - ==================================================
+2026-02-09 18:35:36,893 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 18:35:36,893 - INFO - LLM调用记录
+2026-02-09 18:35:36,893 - INFO - 时间戳: 2026-02-09T18:35:36.893974
+2026-02-09 18:35:36,895 - INFO - Temperature: 0.7
+2026-02-09 18:35:36,895 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: Risk analysis – Performing a risk analysis before incorporating a new data source is an essential step in mitigating
+the impact of changes in data sources. This analysis involves identifying the potential risks associated with the data
+source, which we have covered in Section 3.1. The analysis should be comprehensive, considering both technical and
+non-technical aspects of the data source, a...
+2026-02-09 18:35:36,896 - INFO - --------------------------------------------------
+2026-02-09 18:36:11,090 - INFO - LLM调用成功，响应长度: 1609 字符
+2026-02-09 18:36:11,091 - INFO - ==================================================
+2026-02-09 18:36:11,093 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 18:36:11,094 - INFO - LLM调用记录
+2026-02-09 18:36:11,094 - INFO - 时间戳: 2026-02-09T18:36:11.094806
+2026-02-09 18:36:11,094 - INFO - Temperature: 0.7
+2026-02-09 18:36:11,095 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: machine learning models, which may impact their performance if not adequately addressed, especially when black-box
+models need to be replaced by more interpretative variants [ 17,18,19]. Finally, public trust can be significantly affected.
+If stakeholders perceive that machine learning is being used inappropriately or unethically, they may lose faith in the
+integrity and reliability of offic...
+2026-02-09 18:36:11,096 - INFO - --------------------------------------------------
+2026-02-09 18:36:43,042 - INFO - LLM调用成功，响应长度: 1489 字符
+2026-02-09 18:36:43,043 - INFO - ==================================================
+2026-02-09 18:36:43,045 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 18:36:43,047 - INFO - LLM调用记录
+2026-02-09 18:36:43,048 - INFO - 时间戳: 2026-02-09T18:36:43.047201
+2026-02-09 18:36:43,048 - INFO - Temperature: 0.7
+2026-02-09 18:36:43,048 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: CHANGING DATA SOURCES IN THE AGE OF
+MACHINE LEARNING
+FOR OFFICIAL STATISTICS
+PRESENTED AT UNECE M ACHINE LEARNING FOR OFFICIAL STATISTICS WORKSHOP 2023
+Cedric De Boom
+Statistics Flanders
+Belgium
+cedric.deboom@vlaanderen.be
+Michael Reusens
+Statistics Flanders
+Belgium
+michael.reusens@vlaanderen.be
+June 6, 2023
+ABSTRACT
+Data science has become increasingly essential for the production of offici...
+2026-02-09 18:36:43,050 - INFO - --------------------------------------------------
+2026-02-09 18:37:24,103 - INFO - LLM调用成功，响应长度: 1167 字符
+2026-02-09 18:37:24,104 - INFO - ==================================================
+2026-02-09 18:37:24,106 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 18:37:24,107 - INFO - LLM调用记录
+2026-02-09 18:37:24,107 - INFO - 时间戳: 2026-02-09T18:37:24.106350
+2026-02-09 18:37:24,107 - INFO - Temperature: 0.7
+2026-02-09 18:37:24,108 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: well as challenges related to explainability, accuracy, reproducibility, timeliness, and cost effectiveness [ 6]. As statistical
+agencies grapple with these challenges, it is essential to ensure that the benefits of machine learning are balanced
+against the risks and that the resulting insights are both accurate and representative. In this paper, we explore the
+changing data sources in the a...
+2026-02-09 18:37:24,108 - INFO - --------------------------------------------------
+2026-02-09 18:38:16,329 - INFO - LLM调用成功，响应长度: 1510 字符
+2026-02-09 18:38:16,330 - INFO - ==================================================
+2026-02-09 18:38:16,333 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 18:38:16,333 - INFO - LLM调用记录
+2026-02-09 18:38:16,334 - INFO - 时间戳: 2026-02-09T18:38:16.333044
+2026-02-09 18:38:16,334 - INFO - Temperature: 0.7
+2026-02-09 18:38:16,334 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: regulations or standards. Furthermore, changes in business requirements or strategy may also lead to changes in API
+endpoints. For instance, a company may introduce new products or services, modify their existing offerings, or change
+their pricing.
+A recent, telling example is the Twitter API. In 2021, Twitter launched version 2 of its popular API that introduced
+many changes in endpoints, d...
+2026-02-09 18:38:16,335 - INFO - --------------------------------------------------
+2026-02-09 18:38:44,796 - INFO - LLM调用成功，响应长度: 2196 字符
+2026-02-09 18:38:44,797 - INFO - ==================================================
+2026-02-09 18:38:44,800 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 18:38:44,801 - INFO - LLM调用记录
+2026-02-09 18:38:44,801 - INFO - 时间戳: 2026-02-09T18:38:44.801103
+2026-02-09 18:38:44,801 - INFO - Temperature: 0.7
+2026-02-09 18:38:44,802 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: and careful planning with a horizon of multiple years. To end on a positive note, despite the challenges associated with
+changing data sources, machine learning offers many opportunities for official statistics. By being aware of the risks
+and taking necessary precautions, statistical agencies can leverage these opportunities while maintaining the integrity
+and reliability of their data-driv...
+2026-02-09 18:38:44,802 - INFO - --------------------------------------------------
+2026-02-09 18:39:24,732 - INFO - LLM调用成功，响应长度: 1381 字符
+2026-02-09 18:39:24,734 - INFO - ==================================================
+2026-02-09 18:39:24,735 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 18:39:24,736 - INFO - LLM调用记录
+2026-02-09 18:39:24,736 - INFO - 时间戳: 2026-02-09T18:39:24.736733
+2026-02-09 18:39:24,736 - INFO - Temperature: 0.7
+2026-02-09 18:39:24,736 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the relevance between the query and the chunk content.
+
+Query: 这篇文章的主题是什么
+
+Chunk Content: incorporating machine learning into official statistical production, one can benefit from the strengths of both approaches
+and make more informed decisions based on the most current and accurate data [10].
+2.2 External data sources
+Let’s focus on the data sources that will power such machine learning models. Their nature, size, structure,
+frequency... can be vastly different, they must typic...
+2026-02-09 18:39:24,737 - INFO - --------------------------------------------------
+2026-02-09 18:40:16,340 - INFO - LLM调用成功，响应长度: 1450 字符
+2026-02-09 18:40:16,342 - INFO - ==================================================
+2026-02-09 18:40:16,347 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 18:40:16,348 - INFO - LLM调用记录
+2026-02-09 18:40:16,348 - INFO - 时间戳: 2026-02-09T18:40:16.348263
+2026-02-09 18:40:16,348 - INFO - Temperature: 0.7
+2026-02-09 18:40:16,348 - INFO - 消息内容:
+[system]: 你是一位知识渊博的助手，能够基于提供的上下文信息准确回答用户问题。
+[user]: 基于以下上下文信息回答用户的问题：
+
+上下文：
+With the right tools, workforce, technological advances, mindset, and legislative support, these challenges can and
+should be manageable. The most challenging piece of the puzzle, however – and one that is more than often ignored –
+is the lack of control you can exert over the data sources that are externally gathered. As a national statistics agency,
+traditionally, survey data and administrative records that power official statistics are completely under your own control...
+2026-02-09 18:40:16,349 - INFO - --------------------------------------------------
+2026-02-09 18:41:40,004 - INFO - LLM调用成功，响应长度: 1320 字符
+2026-02-09 18:41:40,005 - INFO - ==================================================
+2026-02-09 18:41:40,011 - INFO - 调用类型: call_with_system_prompt
+2026-02-09 18:41:40,012 - INFO - LLM调用记录
+2026-02-09 18:41:40,012 - INFO - 时间戳: 2026-02-09T18:41:40.012115
+2026-02-09 18:41:40,012 - INFO - Temperature: 0.7
+2026-02-09 18:41:40,013 - INFO - 消息内容:
+[system]: You are an expert evaluator that scores answers on a scale of 1-5 based on specific criteria.
+[user]: Please evaluate the quality of the following answer based on the provided question and context.
+
+Question: 这篇文章的主题是什么
+
+Context: With the right tools, workforce, technological advances, mindset, and legislative support, these challenges can and
+should be manageable. The most challenging piece of the puzzle, however – and one that is more than often ignored –
+is the lack of control you can exert over the data sources that are externally gathered. As a national statistics agency,
+traditionally, sur...
+2026-02-09 18:41:40,013 - INFO - --------------------------------------------------
+2026-02-09 18:42:15,332 - INFO - LLM调用成功，响应长度: 1152 字符
+2026-02-09 18:42:15,333 - INFO - ==================================================

@@ -1,0 +1,80 @@
+# Agent模块提示词
+# 用于查询分析、决策和响应生成
+
+query_analysis:
+  template: |
+    请分析以下用户查询，提取关键信息：
+    
+    查询：{original_query}
+    
+    请以JSON格式返回分析结果，包含以下字段：
+    - query_type: 查询类型（学术研究、技术问题、一般知识、需要RAG等）
+    - keywords: 关键词列表
+    - intent: 用户意图描述
+    - complexity: 复杂度评估（简单、中等、复杂）
+    - needs_external_data: 是否需要外部数据支持（true/false）
+    - domain: 所属领域（如：计算机科学、数学、物理等）
+
+decision:
+  template: |
+    基于以下查询分析结果，请决定是否需要使用外部工具，如果需要，使用哪个工具以及相应的参数：
+    
+    原始查询：{original_query}
+    
+    查询分析：
+    - 类型：{query_type}
+    - 意图：{intent}
+    - 关键词：{keywords}
+    - 领域：{domain}
+    - 复杂度：{complexity}
+    - 需要外部数据：{needs_external_data}
+    
+    可用工具列表：
+    1. RAG系统
+       - 用途：从本地知识库检索相关信息
+       - 适用场景：学术研究、技术问题、需要基于已有文档的查询
+       - 参数：无（自动使用查询）
+       - 返回：检索到的相关文档和生成的回答
+    
+    2. arXiv搜索工具
+       - 用途：搜索学术论文
+       - 适用场景：学术研究、技术问题、计算机科学、数学、物理等领域
+       - 参数：
+         - keyword: 搜索关键词
+         - max_results: 最大返回结果数量（1-10）
+       - 返回：相关学术论文列表
+    
+    3. Wikipedia搜索工具
+       - 用途：搜索百科知识
+       - 适用场景：概念解释、一般知识查询
+       - 参数：
+         - query: 搜索查询
+       - 返回：百科条目信息
+    
+    4. Web搜索工具
+       - 用途：通用网络搜索
+       - 适用场景：其他所有情况
+       - 参数：
+         - query: 搜索查询
+         - max_results: 最大返回结果数量（1-10）
+       - 返回：网页搜索结果
+    
+    请以JSON格式返回决策结果，包含以下字段：
+    - use_tool: 是否使用工具（true/false）
+    - tool_name: 工具名称（rag/arxiv/wikipedia/web）
+    - tool_params: 工具参数
+    - reason: 决策理由
+
+direct_response:
+  template: |
+    基于以下查询分析，直接回答用户的问题：
+    
+    原始查询：{original_query}
+    
+    查询分析：
+    - 类型：{query_type}
+    - 意图：{intent}
+    - 复杂度：{complexity}
+    - 领域：{domain}
+    
+    请提供一个准确、简洁的响应。

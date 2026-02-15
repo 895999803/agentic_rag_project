@@ -1,0 +1,22 @@
+# 答案评估提示词
+answer_evaluation:
+  template: |
+    Please evaluate the quality of the following answer based on the provided question and context.
+
+    Question: {question}
+
+    Context: {context}
+
+    Answer: {answer}
+
+    Please provide a score from 1 to 5 for each of the following criteria:
+
+    1. Answer Relevance (1-5): How well does the answer address the question and use the provided context?
+    2. Answer Correctness (1-5): How factually accurate is the answer based on the context? (Only if expected answer is provided)
+    3. Answer Completeness (1-5): How complete and comprehensive is the answer?
+    4. Answer Coherence (1-5): How well-structured and coherent is the answer?
+
+    Please respond with ONLY a JSON object in the following format:
+    {{"relevance": X, "correctness": X, "completeness": X, "coherence": X}}
+
+    Where X is a number from 1 to 5 for each criterion.

@@ -1,0 +1,24 @@
+2026-02-09 17:40:44,271 - INFO - Successfully connected to the database.
+2026-02-09 17:40:44,272 - INFO - pgvector extension ensured.
+2026-02-09 17:40:44,275 - INFO - Table papers already exists. Skipping table creation.
+2026-02-09 17:40:44,275 - INFO - Table paper_chunks already exists. Skipping chunks table creation.
+2026-02-09 17:40:44,276 - INFO - Table papers has 1 rows after setup.
+2026-02-09 17:40:44,277 - INFO - Table paper_chunks has 8 rows after setup.
+2026-02-09 17:40:44,314 - INFO - Successfully connected to the database.
+2026-02-09 17:40:44,353 - INFO - Successfully connected to the database.
+2026-02-09 17:53:08,722 - INFO - Successfully connected to the database.
+2026-02-09 17:53:08,727 - INFO - pgvector extension ensured.
+2026-02-09 17:53:08,730 - INFO - Table papers already exists. Skipping table creation.
+2026-02-09 17:53:08,730 - INFO - Table paper_chunks already exists. Skipping chunks table creation.
+2026-02-09 17:53:08,731 - INFO - Table papers has 1 rows after setup.
+2026-02-09 17:53:08,732 - INFO - Table paper_chunks has 8 rows after setup.
+2026-02-09 17:53:08,762 - INFO - Successfully connected to the database.
+2026-02-09 17:53:08,789 - INFO - Successfully connected to the database.
+2026-02-09 18:27:14,376 - INFO - Successfully connected to the database.
+2026-02-09 18:27:14,377 - INFO - pgvector extension ensured.
+2026-02-09 18:27:14,379 - INFO - Table papers already exists. Skipping table creation.
+2026-02-09 18:27:14,379 - INFO - Table paper_chunks already exists. Skipping chunks table creation.
+2026-02-09 18:27:14,380 - INFO - Table papers has 1 rows after setup.
+2026-02-09 18:27:14,381 - INFO - Table paper_chunks has 8 rows after setup.
+2026-02-09 18:27:14,414 - INFO - Successfully connected to the database.
+2026-02-09 18:27:14,443 - INFO - Successfully connected to the database.

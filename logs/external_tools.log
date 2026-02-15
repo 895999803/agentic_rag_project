@@ -1,0 +1,28 @@
+2026-02-09 17:37:24,233 - external_tools - INFO - Searching arXiv for keyword: machine learning
+2026-02-09 17:37:31,907 - external_tools - INFO - Downloading arXiv PDF from: https://arxiv.org/pdf/2306.04338v1
+2026-02-09 17:37:31,911 - external_tools - INFO - PDF file already exists: C:\Users\Forever\Desktop\test\agentic_rag_project\documents\2306.04338v1.pdf
+2026-02-09 17:40:34,777 - external_tools - INFO - Searching arXiv for keyword: machine learning
+2026-02-09 17:40:43,482 - external_tools - INFO - Downloading arXiv PDF from: https://arxiv.org/pdf/2306.04338v1
+2026-02-09 17:40:43,485 - external_tools - INFO - PDF file already exists: C:\Users\Forever\Desktop\test\agentic_rag_project\documents\2306.04338v1.pdf
+2026-02-09 17:51:34,517 - external_tools - INFO - Searching arXiv for keyword: machine learning
+2026-02-09 17:53:08,540 - external_tools - INFO - Downloading arXiv PDF from: https://arxiv.org/pdf/2306.04338v1
+2026-02-09 17:53:08,541 - external_tools - INFO - PDF file already exists: C:\Users\Forever\Desktop\test\agentic_rag_project\documents\2306.04338v1.pdf
+2026-02-09 17:59:49,646 - external_tools - INFO - Translating text with MarianMT, target language: zh
+2026-02-09 17:59:49,717 - external_tools - INFO - Initializing MarianMT model: Helsinki-NLP/opus-mt-en-zh
+2026-02-09 18:01:08,441 - external_tools - INFO - Text translation completed
+2026-02-09 18:01:17,278 - external_tools - INFO - Translating text with MarianMT, target language: zh
+2026-02-09 18:01:17,278 - external_tools - INFO - Initializing MarianMT model: Helsinki-NLP/opus-mt-en-zh
+2026-02-09 18:02:32,984 - external_tools - INFO - Text translation completed
+2026-02-09 18:03:03,776 - external_tools - INFO - Summarizing paper content
+2026-02-09 18:03:43,529 - external_tools - INFO - Paper summarization completed
+2026-02-09 18:25:56,970 - external_tools - INFO - Searching arXiv for keyword: machine learning
+2026-02-09 18:27:14,187 - external_tools - INFO - Downloading arXiv PDF from: https://arxiv.org/pdf/2306.04338v1
+2026-02-09 18:27:14,188 - external_tools - INFO - PDF file already exists: C:\Users\Forever\Desktop\test\agentic_rag_project\documents\2306.04338v1.pdf
+2026-02-09 18:27:22,044 - external_tools - INFO - Translating text with MarianMT, target language: zh
+2026-02-09 18:27:34,378 - external_tools - INFO - Initializing MarianMT model: Helsinki-NLP/opus-mt-en-zh
+2026-02-09 18:27:52,496 - external_tools - INFO - Text translation completed
+2026-02-09 18:29:46,018 - external_tools - INFO - Translating text with MarianMT, target language: zh
+2026-02-09 18:29:46,019 - external_tools - INFO - Initializing MarianMT model: Helsinki-NLP/opus-mt-en-zh
+2026-02-09 18:30:10,059 - external_tools - INFO - Text translation completed
+2026-02-09 18:31:53,749 - external_tools - INFO - Summarizing paper content
+2026-02-09 18:33:56,416 - external_tools - INFO - Paper summarization completed

@@ -1,0 +1,18 @@
+# 查询扩展提示词
+query_expansion:
+  template: |
+    请为以下学术查询生成相关的扩展查询：
+
+    原始查询：{original_query}
+
+    请生成5-8个相关的查询变体，每个变体应该：
+    1. 从不同角度探索相同或相关主题
+    2. 使用不同的关键词和表达方式
+    3. 涵盖更广泛或更具体的搜索范围
+    4. 保持学术性和专业性
+
+    请以JSON格式返回，包含以下字段：
+    - original_query: 原始查询
+    - expanded_queries: 扩展查询列表
+    - suggested_keywords: 建议的关键词列表
+    - search_categories: 建议的搜索类别
